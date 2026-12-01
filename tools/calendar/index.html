@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calendar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="calendar.css">
+</head>
+<body>
+  <header class="bar">
+    <div class="brand">Calendar</div>
+    <div class="monthnav">
+      <button class="icon-btn" id="btn-prev" aria-label="Previous month">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <div class="month" aria-live="polite"><span id="month-name"></span><span class="month__year" id="month-year"></span></div>
+      <button class="icon-btn" id="btn-next" aria-label="Next month">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+      </button>
+    </div>
+    <div class="legend" id="legend">
+      <button class="icon-btn" id="btn-legend" aria-label="Legend" aria-expanded="false">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="5" height="5" rx="1"/><rect x="3" y="15" width="5" height="5" rx="1"/><path d="M12 6.5h9M12 17.5h9"/></svg>
+      </button>
+      <div class="legend__menu">
+        <div class="legend__panel" id="legend-list"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="cal">
+    <div class="weekdays" id="weekdays"></div>
+    <div class="viewport" id="viewport"></div>
+  </main>
+
+<script src="calendar.js"></script>
+</body>
+</html>

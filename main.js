@@ -767,6 +767,7 @@ function saveOrganized() {
 var toolData = {
   "Productivity": [
     { "title": "Planner", "id": "planner", "url": "./tools/planner/index.html", "icon": "planner" },
+    { "title": "Calendar", "id": "calendar", "url": "./tools/calendar/index.html", "icon": "calendar" },
     { "title": "Pomodoro", "id": "pomodoro", "url": "./tools/pomodoro/index.html", "icon": "pomodoro" },
     { "title": "Notepad", "id": "notepad", "url": "./tools/notepad/index.html", "icon": "notepad" }
   ],
