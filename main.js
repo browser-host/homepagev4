@@ -780,6 +780,7 @@ var toolData = {
   "Data Transformation": [
     { "title": "Base64 to Mp3", "id": "base64", "url": "./tools/base64 to mp3/base64.html", "icon": "computer-download" },
     { "title": "Clipboard to Image", "id": "clipboard-to-image", "url": "./tools/clipboard to image/clipboardToImage.html", "icon": "clipboard" },
+    { "title": "Clipboard Inspector", "id": "clipboard-inspector", "url": "./tools/clipboard inspector/index.html", "icon": "clipboard-inspect" },
     { "title": "Cyberchef", "id": "cyberchef", "url": "./tools/CyberChef_v10.19.4/CyberChef_v10.19.4.html", "icon": "code" },
     { "title": "PDF Bytes", "id": "pdf-bytes", "url": "./tools/pdf-bytes/index.html", "icon": "pdf" },
     { "title": "Diff", "id": "diff", "url": "./tools/diff/index.html", "icon": "diff" }
