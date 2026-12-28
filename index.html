@@ -5,6 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Need a Thing</title>
 
+  <!-- PWA -->
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/png" href="icons/pwa/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/pwa/apple-touch-icon.png">
+
   <!-- sp-theme placeholder links: sp-theme.js finds these by ID and sets their hrefs.
        Positioned before dark.css so the page theme tokens win the cascade. -->
   <link id="sp-theme-tokens" rel="stylesheet">
@@ -27,6 +33,7 @@
   <!-- App JS -->
   <script src="./JS/utility.js"></script>
   <script src="main.js"></script>
+  <script src="./JS/pwa.js"></script>
 </head>
 <body>
   <sp-theme></sp-theme>
